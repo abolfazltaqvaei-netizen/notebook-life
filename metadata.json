@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Persona Chat",
+  "description": "An application that allows users to define a personality and role for a Gemini-powered chatbot and then engage in a conversation with it.",
+  "requestFramePermissions": []
+}
